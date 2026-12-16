@@ -1,24 +1,41 @@
-# Gestor_inverciones
-Aplicación personal para gestionar cartera de inversiones. El proyecto esta en fase de definición funcional: primero iré organizando las funciones y decisiones; el desarrollo del código será posterior a esto.
+# Gestor de Inversiones
 
-# Objetivo
-El objetivo es llevar un registro de tus inversiones y movimientos del capital de varios bróker unificados en una sola app para mas control y seguimiento de estas, tanto con una visión de las cuentas juntas como de cada cuenta independientemente.
+Aplicación personal para gestionar carteras de inversión y movimientos de capital de forma unificada.  
+El proyecto se encuentra actualmente en **fase de definición funcional y diseño** antes de iniciar la implementación del MVP.
 
-# Funcionalidades previstas para una primera versión
-- Gestionar acciones, ETF, bonos, efectivo y otros activos.
-- Registrar cada operación individual realizada manualmente.
-- Introducir los precios de compra de los activos manualmente.
-- Calcular el precio de venta usando el método de precio medio ponderado.
-- Mantener el efectivo separado por divisas y por cuentas o bróker y con una alternativa a ver todo tu efectivo global.
-- Registrar cada cambio realizado en las carteras de manera manual y guardando la fecha en la que se realiza cada operación.
-- Registrar los dividendos obtenidos con importe bruto, retenciones, gastos e importe neto, también se tendrá en cuenta los dividendos futuros de cada activo que tengamos en nuestra cartera. Y con una función en particular de poder ver la cantidad de dividendos a obtener en cada mes del año, así como su total anual.
-- Corregir operaciones mediante edición o anulación, conservando la trazabilidad.
+## Objetivo
 
-# Documentacion
-- Espesificacion funcional: descripcion detallada de las funciones y reglas de la aplicacion.
-- Decisiones: decisiones funcionales ya acordadas.
-- Pendientes: preguntas y reglas que todavia tengo que definir.
+Llevar un registro centralizado de inversiones y movimientos de capital procedentes de distintos brókers en una sola aplicación, permitiendo consultar tanto una **visión global consolidada** como el detalle de **cada cuenta de forma independiente**.
 
-# Seguimiento del trabajo
-Las ideas y tareas se organizan en el tablero Gestion de inverciones de GitHub Preojects. Las ire moviendo por etapas:
-Ideas --> Por definir --> Priorizado --> En curso --> En prueba --> Terminado
+## Alcance por versiones (Roadmap)
+
+### `v0.1 - MVP` (Núcleo mínimo funcional)
+- Decisión de plataforma y stack tecnológico de la v1.
+- Diseño del modelo de datos y pantallas principales.
+- Gestión de brókers/cuentas y activos (acciones, ETF, bonos, efectivo y otros).
+- Registro manual de operaciones de compra/venta con precio de compra manual.
+- Cálculo automático del **Precio Medio Ponderado (PMP)** en ventas.
+- Consulta y filtrado básico del histórico de operaciones.
+
+### `v0.2 - Dividendos y Métricas`
+- Efectivo separado por divisas y por cuentas/brókers, con vista de efectivo global.
+- Visión consolidada frente a visión por cuenta.
+- Registro de dividendos cobrados (bruto, retenciones, gastos y neto) y previsión/calendario mensual y anual de dividendos futuros.
+- Edición y anulación de operaciones conservando la trazabilidad.
+- Valoración actual de activos, comisiones y análisis de cartera.
+
+### `v1.0 - Seguridad y Extras`
+- Copias de seguridad, exportación y restauración con cifrado.
+- Mecanismo de bloqueo/PIN de la aplicación.
+- Mejoras futuras: conversión multidivisa histórica, operaciones corporativas, métricas avanzadas (TWR/XIRR), módulo fiscal FIFO e importación CSV/Excel.
+
+## Documentación
+
+- [Especificación funcional](docs/especificacion-funcional.md): descripción estructurada de los requisitos funcionales (`FR1`–`FR13`), requisitos no funcionales (`NFR`) y decisiones pendientes.
+- [Issues del proyecto](https://github.com/dan99fraga/gestor-inversiones/issues): seguimiento detallado por etiquetas e hitos (*Milestones*).
+
+## Seguimiento del trabajo
+
+Las tareas y decisiones se organizan en **GitHub Issues** (agrupadas en Milestones) y en el tablero **Gestión de inversiones** de **GitHub Projects**, siguiendo el flujo:
+
+`Ideas` → `Por definir` → `Priorizado` → `En curso` → `En prueba` → `Terminado`
