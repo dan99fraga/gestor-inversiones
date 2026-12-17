@@ -3,12 +3,14 @@
 > [!NOTE]
 > **Documento vivo (abierto a modificaciones futuras):** Este modelo representa el diseño inicial para la `v0.1 - MVP`. Queda abierto a ajustes durante el desarrollo y a futuras ampliaciones conforme se incorporen las funcionalidades de `v0.2` y `v1.0`.
 
-## 1. Espacio para el esquema visual de la base de datos
+## 1. Esquema de la base de datos (MySQL Workbench y espacio visual)
 
-*(Espacio reservado para añadir el diagrama/esquema visual exportado desde MySQL Workbench, DBeaver o herramienta equivalente una vez creada la base de datos local.)*
+- **Modelo editable en MySQL Workbench:** [`docs/Gestor.mwb`](Gestor.mwb)
+
+*(Espacio reservado para incrustar además la imagen del esquema visual exportada en PNG desde MySQL Workbench — Archivo → Exportar → Exportar como PNG — si se desea previsualizar directamente aquí.)*
 
 <!--
-Cuando generes la imagen del esquema visual, guárdala en `docs/img/esquema-bd.png` y descomenta la línea siguiente:
+Cuando exportes la imagen del esquema visual, guárdala en `docs/img/esquema-bd.png` y descomenta la línea siguiente:
 ![Esquema visual de la base de datos](img/esquema-bd.png)
 -->
 
@@ -96,7 +98,8 @@ En próximas iteraciones, este modelo podrá modificarse o ampliarse con tablas 
 - `asset_valuations` (histórico de valoraciones actuales — `FR11`).
 - `transaction_audit_log` (trazabilidad detallada de ediciones/anulaciones — `FR9`).
 
-## 6. Scripts SQL relacionados
+## 6. Archivos y scripts relacionados
 
+- [`docs/Gestor.mwb`](Gestor.mwb) — Modelo relacional editable en MySQL Workbench.
 - [`docs/schema.sql`](schema.sql) — Definición DDL inicial de tablas, restricciones e índices para MySQL 8.x.
 - [`docs/seed.sql`](seed.sql) — Datos de prueba iniciales (incluye un ejemplo verificable de cálculo de PMP y un activo en seguimiento).
